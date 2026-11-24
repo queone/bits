@@ -3,6 +3,7 @@
 | Version | Summary |
 |---------|---------|
 | Unreleased | |
+| 26.11.23a | Understood or Private take on privacy and AI inference; love quote triage parked |
 | 26.11.18d | AC88 adopt Govna governance files v0.108.0; identifier scan message corrected |
 | 26.11.18c | Every page centers the Bits title |
 | 26.11.18b | Home page centers the title, intro, area links, and About |

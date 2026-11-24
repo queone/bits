@@ -11,7 +11,7 @@ Clear cache and history on exit. Insist on HTTPS. Encrypt DNS with a service suc
 
 We study, monitor, and watch others for a short list of reasons. Curiosity, to understand a thing. Maintenance, to improve it. Fear, to catch changes or threats early. Discovery, because close study turns up the unexpected.
 
-Decisions, since policy should rest on evidence. Money, because knowing a market or a competitor pays. National security and public safety. And passion, since infatuation and love are their own kind of watching. Most surveillance debates are really arguments about which of these reasons is in play, and whether it justifies the intrusion.
+Decisions, since policy should rest on evidence. Money, because knowing a market or a competitor pays. National security and public safety. And passion, since infatuation and love are their own kind of watching. Most surveillance debates are really arguments about which of these reasons is in play, and whether it justifies the intrusion. AI now watches by inference too, which [Understood or Private](understood-or-private.md) takes up.
 
 ### Overreach
 

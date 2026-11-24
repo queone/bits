@@ -134,6 +134,7 @@ Every entry on one page, A to Z, with its area. Type in the search box at the to
 - [Two Systems](mind/two-systems.md) (Mind): Fast and slow thinking as a fiction, what survived, and the remedy.
 - [U.S. Identity Politics](society/us-identity-politics.md) (Society): Identity first, policy rationalized afterward, and the way out.
 - [Understanding Microsoft Access Token Validation](tech/azure/ms-token-validation.md) (Tech): Why only the intended resource should validate an access token, and the Azure Management exception.
+- [Understood or Private](tech/understood-or-private.md) (Tech): Why being understood costs privacy, and what AI inference changes.
 - [Validate YAML in GitHub Actions](tech/git/validate-yaml.md) (Tech): A job that checks the YAML files a push changed against a schema.
 - [Viral Truth](society/viral-truth.md) (Society): What truth can borrow from how lies spread, and what it must not.
 - [Virtue Signaling](society/virtue-signaling.md) (Society): Moral display without action, often unintended, and a test for it.
