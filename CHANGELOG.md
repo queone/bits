@@ -3,6 +3,7 @@
 | Version | Summary |
 |---------|---------|
 | Unreleased | |
+| 26.12.17a | AC90 move to gavel v0.65.1, allowlist 3 bot-blocked hosts; Ordenador links gavel |
 | 26.11.26a | AC89 adopt Govna governance files v0.109.0 |
 | 26.11.23a | Understood or Private take on privacy and AI inference; love quote triage parked |
 | 26.11.18d | AC88 adopt Govna governance files v0.108.0; identifier scan message corrected |

@@ -3,11 +3,10 @@ theme: jekyll-theme-primer
 
 exclude:
   - AGENTS.md
-  - govna/
+  - gavel/
   - plan.md
   - CHANGELOG.md
   - build.sh
   - check.sh
-  - pre-prep.sh
   - all.sh
   - README.md

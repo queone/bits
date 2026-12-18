@@ -6,7 +6,7 @@ Use this document as the owning rulebook for every entry published on the site. 
 
 - Apply this filter to every entry created or edited under `life/`, `mind/`, `society/`, or `tech/`, and to the root site pages `about.md` and `index.md`.
 - Apply `## Triage` to every raw thought the Director offers as a candidate entry.
-- Pass every rule below before an entry counts as implementation-complete.
+- Pass every rule below before a change to an entry counts as complete.
 - Treat the site as how the author sees the world: a short first-person take supported by external references, or a practical how-to, never a full treatment.
 - Prefer removing text over explaining it when an entry exceeds its budget.
 
@@ -107,9 +107,9 @@ Note: the entries on the Principle of Charity, Hanlon's Razor, and Bulverism alr
 ## Consistency And The Stance Register
 
 - Record every settled position in `stance-register.md` as one line with its owning entry.
-- Check every stance-bearing claim in a changed entry against the register before Implement completion.
+- Check every stance-bearing claim in a changed entry against the register before reporting the change.
 - Match, extend, or explicitly supersede the registered line; never contradict it silently.
-- Return to Refine when a changed entry contradicts a registered line.
+- Stop and ask the Director when a changed entry contradicts a registered line.
 - Record a new or changed position in the register in the same pass as the entry.
 - Mark a position `unresolved` when two entries disagree.
 - Settle each `unresolved` line with the Director before either entry ships again.
@@ -160,7 +160,7 @@ Note: the 2026-09-03 review found attention-economy mechanics explained in six e
 - Run the site-wide link sweep monthly through the scheduled workflow, and on demand.
 - Fix the findings of the monthly link sweep in the next release.
 
-Note: the allowlist covers hosts that reject scripted requests: the Congressional Budget Office, Stack Overflow and Stack Exchange, Medium, congress.gov, SAGE, Politico, devgenius, Human Rights Watch, GRC, the Condé Nast Store, The Atlantic, Michael Shermer's site, Americans for Tax Fairness, Business Law Today, and the Concord Coalition. Liveness decays between releases, which is why the sweep repeats.
+Note: the allowlist covers hosts that reject scripted requests: the Congressional Budget Office, Stack Overflow and Stack Exchange, Medium, congress.gov, SAGE, Politico, devgenius, Human Rights Watch, GRC, the Condé Nast Store, The Atlantic, Michael Shermer's site, Americans for Tax Fairness, Business Law Today, the Concord Coalition, The Guardian, Euronews, and Quillette. Liveness decays between releases, which is why the sweep repeats.
 
 ## Code Hosting
 
@@ -207,8 +207,8 @@ Note: triage is this filter run early, on a thought instead of a draft. The voic
 
 ## Check Command
 
-- Run `./check.sh` on every changed entry before Implement completion.
-- Run `./check.sh` on the release's changed entries and `./check.sh --no-net --all` during Package prep, and report both failing-entry counts.
+- Run `./check.sh` on every changed entry before reporting the change; `./build.sh` runs it through `gavel/check.sh`.
+- Run `./check.sh` on the release's changed entries and `./check.sh --no-net --all` before prep through `./build.sh -c release`, and report both failing-entry counts.
 - Run `./check.sh --all` monthly through `.github/workflows/link-sweep.yml`; findings land in the Link sweep issue.
 - Run `./check.sh --selftest` after every change to `check.sh`.
 - Treat any non-warning finding in a changed entry as blocking.
@@ -236,9 +236,9 @@ Detector codes. Privacy: `P-GUID`, `P-SSH`, `P-HEX`, `P-MAC`, `P-EMAIL`, `P-PATH
 
 ## Self-Enhancement
 
-- Record each filter gap found in a closure audit as an `IE<N>:` item in `plan.md` in the same completion report.
+- Name each filter gap found in review as a follow-up idea in the report.
 - Add a detector to `check.sh` for every leak class found in an entry, in the same pass that fixes the entry.
 - Add the literal of every personal leak found to the private denylist.
-- Review this document at every Package for a rule that failed to prevent a finding.
+- Review this document at every release for a rule that failed to prevent a finding.
 - Propose a triage rule change when the Director overrides a verdict for a reason `## Triage` lacks.
 - Retire a rule only through a Director decision.

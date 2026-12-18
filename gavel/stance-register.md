@@ -1,6 +1,6 @@
 # Stance Register
 
-Use this table as the list of settled positions the site holds. One line per position, with the entry that owns it. `./check.sh --register` verifies that every owning path exists. An `unresolved` line marks two entries that disagree; the Director settles it before either entry ships again. Each seed line below is confirmed by the Director at Ratify of the AC that created it; an unconfirmed line is set to `unresolved`.
+Use this table as the list of settled positions the site holds. One line per position, with the entry that owns it. `./check.sh --register` verifies that every owning path exists. An `unresolved` line marks two entries that disagree; the Director settles it before either entry ships again. Each seed line below is confirmed by the Director when the change that created it is approved; an unconfirmed line is set to `unresolved`.
 
 | # | Position | Owning entry | Status |
 |---|----------|--------------|--------|
@@ -17,7 +17,7 @@ Use this table as the list of settled positions the site holds. One line per pos
 | 11 | Public belief is shaped by incentives and distribution more than by accuracy; ask who benefits from a framing; anger spreads because it pays, and planned campaigns ride that current more than they create it. | `society/perception-management.md` | settled |
 | 12 | Quotations are prompts for reflection, not proof. | `mind/famous-quotes.md` | settled |
 | 13 | Natural selection bridged mechanism and meaning, and gradualism is the right frame for mind. | `mind/dennett.md` | settled |
-| 14 | Named living people are criticized for public positions and actions only, never for mental states. | `govna/publishing-filter.md` | settled |
+| 14 | Named living people are criticized for public positions and actions only, never for mental states. | `gavel/publishing-filter.md` | settled |
 | 15 | Truth borrows distribution mechanics such as speed, simplicity, trusted messengers, and repetition, but not outrage or social punishment. | `society/viral-truth.md`, `society/discourse.md` | settled |
 | 16 | Individuals can resist bias, but changing someone else's comforting belief by direct argument rarely works; durable change comes through norms, trusted messengers, and institutions. | `mind/comfort-biases.md`, `mind/pseudoscience.md`, `mind/cultural-cognition.md`, `mind/reflexivity.md` | settled |
 | 17 | Cold logic describes positions, not persons; named figures are criticized for sourced public positions only. | `society/libertarianism.md`, `mind/cold-logic.md` | settled |

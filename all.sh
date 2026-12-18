@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# all.sh — writes all.md and llms-full.txt from the area indexes. Rules: govna/publishing-filter.md ## Check Command
+# all.sh — writes all.md and llms-full.txt from the area indexes. Rules: gavel/publishing-filter.md ## Check Command
 #
 # Targets Bash 3.2+ (macOS system Bash): no associative arrays, mapfile,
 # ${var^^}, or &>>. Needs rg, awk, sed, and coreutils; uses fd when present.

@@ -5131,7 +5131,7 @@ The organizing is never the point. The point is the work, the people, and the id
 
 - Let computers and AI do the sorting, searching, and routine work. AI still needs [checking](written-with-help.md), and [code can keep it in bounds](rules-and-models.md).
 - Automate the routine. A task done the same way every week is a task for a script.
-- Use frameworks that turn good habits into rules a tool can follow. [Govna](https://github.com/queone/govna), which organizes how I work with AI agents on this site, is one.
+- Use frameworks that turn good habits into rules a tool can follow. [gavel](https://github.com/queone/gavel), which organizes how I work with AI agents on this site, is one.
 
 ### Practice
 

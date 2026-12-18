@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# check.sh — publishing-filter checks for this site. Rules: govna/publishing-filter.md
+# check.sh — publishing-filter checks for this site. Rules: gavel/publishing-filter.md
 #
 # Targets Bash 3.2+ (macOS system Bash): no associative arrays, mapfile,
 # ${var^^}, or &>>. Needs rg, curl, awk, and coreutils.
@@ -8,7 +8,7 @@
 #   ./check.sh [paths...]   check the given files, or every .md changed since the latest tag
 #   ./check.sh --all        check the whole site
 #   ./check.sh --selftest   prove each detector on temporary fixtures
-#   ./check.sh --register   validate govna/stance-register.md only
+#   ./check.sh --register   validate gavel/stance-register.md only
 #   ./check.sh --no-net     skip external link fetching (combinable)
 # Output: one "file:line: CODE message" per finding, then "failing entries: N".
 # Exit: 0 clean, 1 findings, 2 usage error. W-* codes are warnings and never fail.
@@ -51,7 +51,7 @@ MARKER_RE='NEEDS REWRITE|\(need link\)|\[Need sources\]|Needs clean up'
 MARKER_CS_RE='\b(TODO|FIXME|TBD)\b'
 HEADING_RE='^#{1,6}[[:space:]]*(Conclusion|Final Thoughts|Bottom Line|Key Insight|Summary|Question|Answer|My take|Opinion|My opinion|Thoughts|My thoughts|Verdict)[[:space:]]*:?[[:space:]]*$'
 URL_SKIP='mydomain\.com|example\.(com|org|net)|somewhere\.com|contoso\.com|169\.254\.169\.254|://(10|192\.168|127)\.|localhost|\{|%s|<|\$|/\.default$|token\.actions\.githubusercontent\.com|management\.azure\.com/?$|graph\.microsoft\.com/?$'
-HOST_ALLOW='cbo\.gov|stackoverflow\.com|stackexchange\.com|medium\.com|congress\.gov|sagepub\.com|politico\.com|devgenius\.io|hrw\.org|grc\.com|condenaststore\.com|theatlantic\.com|michaelshermer\.com|americansfortaxfairness\.org|businesslawtoday\.org|concordcoalition\.org'
+HOST_ALLOW='cbo\.gov|stackoverflow\.com|stackexchange\.com|medium\.com|congress\.gov|sagepub\.com|politico\.com|devgenius\.io|hrw\.org|grc\.com|condenaststore\.com|theatlantic\.com|michaelshermer\.com|americansfortaxfairness\.org|businesslawtoday\.org|concordcoalition\.org|theguardian\.com|euronews\.com|quillette\.substack\.com'
 HOST_SHORT='youtu\.be|youtube\.com|a\.co|aka\.ms|bit\.ly|t\.co|amazon\.com'
 FENCE_MAX=40
 INDEX_MAX=104
@@ -341,7 +341,7 @@ check_index_dir() { # dir
 
 # ── stance register ─────────────────────────────────────────────────────────
 check_register() {
-  local reg="govna/stance-register.md" l row status tok owners pos stem total hit
+  local reg="gavel/stance-register.md" l row status tok owners pos stem total hit
   [ -f "$reg" ] || { emit "$reg" 1 R-PATH "register missing"; return; }
   rg -n -e '^\| *[0-9]+ *\|' "$reg" | while IFS= read -r row; do
     l="${row%%:*}"; row="${row#*:}"
@@ -393,7 +393,7 @@ changed_set() {
 }
 
 all_set() {
-  { fd -e md . life mind society tech govna 2>/dev/null || find life mind society tech govna -name '*.md'; printf '%s\n' about.md index.md all.md AGENTS.md plan.md CHANGELOG.md README.md; } \
+  { fd -e md . life mind society tech gavel 2>/dev/null || find life mind society tech gavel -name '*.md'; printf '%s\n' about.md index.md all.md AGENTS.md plan.md CHANGELOG.md README.md; } \
     | sed 's#^\./##' | sort -u | while read -r f; do [ -f "$f" ] && printf '%s\n' "$f"; done
 }
 
@@ -408,7 +408,7 @@ report() {
 # ── selftest ────────────────────────────────────────────────────────────────
 selftest() {
   local fx="$TMP/fx" clean="$TMP/clean" res ok=0 c gen
-  mkdir -p "$fx/life/sub" "$fx/govna" "$clean/life" "$clean/govna"
+  mkdir -p "$fx/life/sub" "$fx/gavel" "$clean/life" "$clean/gavel"
   printf '# comment line\n\nsecretword\n' >"$TMP/deny.txt"
   {
     printf -- '---\ntype: take\n---\n## Dirty\n'
@@ -478,10 +478,10 @@ SHIM
   printf '## Sub\n' >"$fx/life/sub/index.md"
   gen="$(dirname "$SELF")/all.sh"
   CHECK_ROOT="$fx" "$gen" >/dev/null 2>&1; rg -v -e '\(life/dirty\.md\)' "$fx/all.md" >"$fx/all.tmp"; mv "$fx/all.tmp" "$fx/all.md"
-  printf '# Register\n\n| # | Position | Owning entry | Status |\n|---|---|---|---|\n| 1 | X. | `life/missing.md` | settled |\n| 2 | Y. | `life/dirty.md` | bogus |\n| 3 | Markets reward innovation through price signals. | `life/dirty.md` | settled |\n' >"$fx/govna/stance-register.md"
+  printf '# Register\n\n| # | Position | Owning entry | Status |\n|---|---|---|---|\n| 1 | X. | `life/missing.md` | settled |\n| 2 | Y. | `life/dirty.md` | bogus |\n| 3 | Markets reward innovation through price signals. | `life/dirty.md` | settled |\n' >"$fx/gavel/stance-register.md"
   printf -- '---\ntype: note\n---\n## Clean\n\nA clean [entry](index.md) with one [ref](https://en.wikipedia.org/wiki/Main_Page).\n\nMicrosoft Graph accepts the token. Photos sit in ~/Pictures/x and settings in ~/.config/x.\n' >"$clean/life/clean.md"
   printf '## Life\n\n- [Clean](clean.md)\n' >"$clean/life/index.md"
-  printf '# Register\n\n| # | Position | Owning entry | Status |\n|---|---|---|---|\n| 1 | X. | `life/clean.md` | settled |\n' >"$clean/govna/stance-register.md"
+  printf '# Register\n\n| # | Position | Owning entry | Status |\n|---|---|---|---|\n| 1 | X. | `life/clean.md` | settled |\n' >"$clean/gavel/stance-register.md"
 
   res=$( (CHECK_ROOT="$fx" BITS_DENYLIST="$TMP/deny.txt" "$SELF" life/dirty.md life/untyped.md life/initials.md life/spanish.md life/qa.md life/anchor.md life/zombie.md life/selfok.md life/digest.md; CHECK_ROOT="$fx" "$SELF" --register) 2>&1 )
   for c in P-GUID P-SSH P-HEX P-MAC P-EMAIL P-PATH P-ORG P-DENY P-SELF W-YEAR W-PERSONAL B-TYPE B-WORDS B-FENCE L-REL L-ANCHOR L-ABS L-EXT X-MARKER X-HEADING X-LANG X-QA X-FENCE W-NAME W-PLAIN W-ZOMBIE W-ANCHOR W-STALE I-INDEX I-LONG I-ALL R-PATH; do
