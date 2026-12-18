@@ -1,6 +1,6 @@
 # AGENTS.md
 
-`gavel` v0.65.1 owns the text above `## Project Rules` in `AGENTS.md`, the text above
+`gavel` v0.66.0 owns the text above `## Project Rules` in `AGENTS.md`, the text above
 `## Project Practices` in guides, and all of `build.sh` and `gavel/ac-template.md`.
 Update these only with `gavel update`. Report faults in the `gavel` repository.
 Edit local sections below those headings here.
@@ -65,8 +65,6 @@ Edit local sections below those headings here.
   after its last. TIER is `default`, or the word after `-c` or `--check=`. The script chooses what
   each TIER runs. Exit nonzero for a TIER the script does not know, and when a check chosen for the
   call fails or cannot run.
-- Keep the script a thin launcher. Put its logic in Go tests in a module under `gavel/check/`, run
-  them from that folder, and call `t.Parallel()` in each test that shares no state with another.
 
 ## Review
 
@@ -152,7 +150,6 @@ Edit local sections below those headings here.
 
 - Apply `gavel/publishing-filter.md` to every entry created or edited under `life/`, `mind/`, `society/`, or `tech/`.
 - Declare `type` front matter on every entry created or edited.
-- Keep the check logic in the root `check.sh`, and keep `gavel/check.sh` a launcher that calls it.
 - Run `./build.sh -c release` before prep, and report its three result lines.
 - Check every stance-bearing claim in a changed entry against `gavel/stance-register.md`.
 - Stop and ask the Director when a changed entry contradicts a registered stance.
@@ -172,6 +169,10 @@ Edit local sections below those headings here.
 - Draft no `take` or `note` before the Director states a position on it.
 - Log a triage verdict in `gavel/triage-log.md` only after the Director confirms or overrides it.
 - Treat the Director's confirmation of a verdict as authorization to log that verdict.
+
+### Checks
+
+- Keep the check logic in the root `check.sh`, and keep `gavel/check.sh` a launcher that calls it.
 
 ### Entry Handling
 
