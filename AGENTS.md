@@ -1,6 +1,6 @@
 # AGENTS.md
 
-`gavel` v0.66.0 owns the text above `## Project Rules` in `AGENTS.md`, the text above
+`gavel` v0.78.0 owns the text above `## Project Rules` in `AGENTS.md`, the text above
 `## Project Practices` in guides, and all of `build.sh` and `gavel/ac-template.md`.
 Update these only with `gavel update`. Report faults in the `gavel` repository.
 Edit local sections below those headings here.
@@ -30,6 +30,7 @@ Edit local sections below those headings here.
 - Treat a request for a change that needs an AC as approval to write that AC.
 - Work on one AC at a time: start the next only after the Director has reviewed the result of the current one.
 - When a request needs more than one AC, write the first and name the others for the Director, one line each.
+- Write the Director's direction for more than one AC in `plan.md` itself.
 - Search `plan.md` for the paths and terms the change touches before you write the AC.
 - While you plan, answer each question from the code. Run something to answer one only when the code cannot
   settle a decision in the AC, and get the Director's approval first for a build, a whole test suite, a
@@ -56,6 +57,8 @@ Edit local sections below those headings here.
 - Include tests in the same pass as every code change.
 - Write each test of a fix so that it fails without the fix.
 - Update affected docs in the same pass.
+- When you shorten instructions, keep each rule's requirements, scope, exceptions, limits,
+  required fields and recovery steps.
 - Use repository-relative paths in committed files, never a path under a home folder.
 - After completing each change, run `./build.sh` if there is any entry at `gavel/check.sh`, even a
   broken link. Run each check that `## Project Rules` requires for this change unless the build ran it.

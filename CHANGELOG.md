@@ -3,6 +3,7 @@
 | Version | Summary |
 |---------|---------|
 | Unreleased | |
+| 26.12.18a | Update shared gavel files to v0.78.0 |
 | 26.12.17b | AC91 update to gavel v0.66.0; check-logic rule gets its own Checks heading |
 | 26.12.17a | AC90 move to gavel v0.65.1, allowlist 3 bot-blocked hosts; Ordenador links gavel |
 | 26.11.26a | AC89 adopt Govna governance files v0.109.0 |
