@@ -3,6 +3,7 @@
 | Version | Summary |
 |---------|---------|
 | Unreleased | |
+| 26.12.19b | Update shared gavel files to v0.81.1; refill plan.md at 90 |
 | 26.12.19a | Update shared gavel files to v0.80.0 |
 | 26.12.18a | Update shared gavel files to v0.78.0 |
 | 26.12.17b | AC91 update to gavel v0.66.0; check-logic rule gets its own Checks heading |
