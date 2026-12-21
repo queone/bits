@@ -3,6 +3,7 @@
 | Version | Summary |
 |---------|---------|
 | Unreleased | |
+| 26.12.20b | Update gavel to v0.87.0 |
 | 26.12.20a | Update shared gavel files to v0.85.0 |
 | 26.12.19b | Update shared gavel files to v0.81.1; refill plan.md at 90 |
 | 26.12.19a | Update shared gavel files to v0.80.0 |
