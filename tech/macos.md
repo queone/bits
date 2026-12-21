@@ -5,6 +5,7 @@ type: reference
 macOS bits.
 
 - [iCloud Photos Backup Guide](icloud-photos.md)
+- [When Contacts Stops Syncing](contacts-sync.md)
 
 ### Mac Migration
 - Update hostname: 

@@ -9,6 +9,7 @@
 - [Arcade](arcade.md): MAME on a desktop and on a Raspberry Pi, with the cabinet configuration.
 - [AWS](aws.md): The account shape the new sign-up creates, instance comparison, and metadata commands.
 - [Azure](azure/index.md): Entra, management hierarchy, CLI install, VMs, and PowerShell.
+- [Contacts Sync](contacts-sync.md): When iCloud Contacts stops syncing with no warning, and the fix.
 - [Containers](containers.md): Docker installation and the commands I reach for.
 - [Devops Documentation](devops-docs.md): The four kinds of documentation and how to write them.
 - [Dispositions](dispositions.md): The recorded decision on a finding, the common labels, and why none of them means fixed.

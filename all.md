@@ -35,6 +35,7 @@ Every entry on one page, A to Z, with its area. Type in the search box at the to
 - [Confederate Monuments](society/monuments.md) (Society): Memorials to a myth, not to history.
 - [Consciousness](mind/consciousness.md) (Mind): The easy problem, the hard problem, the answers on offer, and why I side with Dennett.
 - [Constitutional Republic](society/constitutional-republic.md) (Society): Why "republic, not democracy" is a false choice, and what is contested.
+- [Contacts Sync](tech/contacts-sync.md) (Tech): When iCloud Contacts stops syncing with no warning, and the fix.
 - [Containers](tech/containers.md) (Tech): Docker installation and the commands I reach for.
 - [Cultural Cognition](mind/cultural-cognition.md) (Mind): Reading facts through group identity, and how societies move past it.
 - [Daniel Dennett](mind/dennett.md) (Mind): Gradualism, intuition pumps, and Darwin's dangerous idea.

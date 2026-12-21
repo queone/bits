@@ -4,6 +4,7 @@ Use this table as the record of triage verdicts on candidate entries. `publishin
 
 | Date | Verdict | Label | Detail | Entry |
 |------|---------|-------|--------|-------|
+| 2026-12-21 | Publish | Contacts sync that fails with no warning after an account change: the test and the fix | `tech/`, `note`, "When Contacts Stops Syncing" | `tech/contacts-sync.md` |
 | 2026-11-28 | Park | Humanity as an unfinished experiment: making a future versus deserving one | Needs a stated position on the one claim no entry owns, making a future versus deserving one, and a named example of the "deserve" question; drafted with model help, so the position comes first | |
 | 2026-11-23 | Publish | Being understood versus staying private, sharpened by AI inference | `tech/`, `take`, "Understood or Private" | `tech/understood-or-private.md` |
 | 2026-11-20 | Park | Love as predator and prey: you never know which one you are (unattributed) | Source found and room made in `mind/famous-quotes.md` | |
