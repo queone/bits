@@ -80,6 +80,7 @@ Every entry on one page, A to Z, with its area. Type in the search box at the to
 - [Kidneys and Blood Pressure](life/kidneys-bp.md) (Life): How the kidneys regulate blood pressure and what that means for diet.
 - [Legacy](life/legacy.md) (Life): Why wanting to be remembered is ego, and what is worth passing on anyway.
 - [Libertarianism](society/libertarianism.md) (Society): Where body sovereignty stops serving people.
+- [Lucky Than Good](life/lucky-than-good.md) (Life): Ten traits that build luck, and the discernment to know when to pivot.
 - [macOS](tech/macos.md) (Tech): Migration, shell setup, networking, image conversion, and hardware info.
 - [Markets and Capitalism](society/markets-capitalism.md) (Society): Tools, not moral oracles; outcomes depend on the rules.
 - [Mild Leviathan](society/mild-leviathan.md) (Society): AI as a volunteered mild Leviathan for self-governance.

@@ -333,6 +333,30 @@ To me it is the sense of beauty pointed forward. You plant the tree because a wo
 
 [Bertrand Russell](growing-old.md) answered the fear of death by letting the walls of the ego recede. The same cure works here. Drop the legacy. Keep the posterity. Then go back to the moment.
 
+==== Lucky Than Good (Life) https://que.one/life/lucky-than-good.html
+Kind: take
+
+## Lucky Than Good
+
+People often praise raw intelligence and creative talent as if they were the traits that matter most for success. I think that praise misses a great deal. Intelligence does help. Higher [IQ](https://en.wikipedia.org/wiki/Intelligence_quotient#Social_correlations) goes with more schooling, better jobs, and higher pay, though its link to pay is modest. But IQ is hard to change, and most of the traits below are not.
+
+An old saying holds that it is better to be lucky than good. Luck is [partly built](personal-growth.md), though, and these traits are how it gets built. I think they matter at least as much as raw intelligence:
+
+1. **Persistent:** Staying with a problem long enough to make progress, with discipline and patience.
+2. **Curious:** Asking questions and being willing to learn, while noticing details and considering unfamiliar ideas.
+3. **Adaptable:** Changing course when circumstances change, and improvising when needed.
+4. **Resourceful:** Making good use of what's available to find new, practical, inventive solutions.
+5. **Reliable:** Following through and earning trust.
+6. **Kind:** Treating people well and building strong relationships.
+7. **Courageous:** Taking worthwhile action despite uncertainty.
+8. **Well-connected:** Knowing people who can share opportunities and advice.
+9. **Wise:** Knowing what matters and judging well, from experience and intuition.
+10. **Playful:** Experimenting without needing an immediate practical result.
+
+It is also better to be curious than certain. And it is better to be imaginative than knowledgeable, although the two are often strongest together. Einstein said as much in a [1929 interview](https://en.wikiquote.org/wiki/Albert_Einstein#Viereck_interview_(1929)): "Imagination is more important than knowledge."
+
+The trick is knowing when to stop pursuing one thing and pivot to another. That is discernment, the part of wisdom that judges when a change is warranted. Every moment we spend on one thing is time we cannot spend on another. Economists call that the [opportunity cost](https://en.wikipedia.org/wiki/Opportunity_cost).
+
 ==== Mix Music Into a Video (Life) https://que.one/life/mix-music-video.html
 Kind: howto
 
@@ -382,7 +406,7 @@ Kind: take
 
 What I have settled on for [personal growth](https://en.wikipedia.org/wiki/Personal_development) fits in a few lines. Keep changing. The goal is to be a different and better person than I was ten years ago, not to defend that older version.
 
-Start from one fact: neither the universe nor anyone in it owes me anything. That turns every good thing into something to notice, not something to expect. Good things do tend to happen to lucky people. But luck is partly built. I can put myself in the places, rooms, and habits where luck is more likely to find me.
+Start from one fact: neither the universe nor anyone in it owes me anything. That turns every good thing into something to notice, not something to expect. Good things do tend to happen to lucky people. But luck is partly built. I can put myself in the places, rooms, and [habits](lucky-than-good.md) where luck is more likely to find me.
 
 Value the small things, without becoming obsessed with them, and never take them for granted. Joke most of the time, and save politics for talk that can be thoughtful and substantive. And outsource wisely. When a task is outside my skill or my time, and I can afford it, paying someone who does it well is not laziness. It is leverage. The older I get, the more that trade is worth.
 
@@ -616,6 +640,7 @@ Truth-seeking is a duty. Most entries on this site end in the same shape: stop d
 |---|---|---|
 | Expecting good things | Notice them, since nothing is owed | [Personal Growth](../life/personal-growth.md) |
 | Arguing politics at every turn | Joke most of the time, and keep political talk thoughtful | [Personal Growth](../life/personal-growth.md) |
+| Counting on raw intelligence or talent | Build the traits that make luck, and know when to pivot | [Lucky Than Good](../life/lucky-than-good.md) |
 | Organizing for its own sake | Organize for the work it frees, big ideas first | [Ordenador](../tech/ordenador.md) |
 | Chasing a legacy | Care for posterity | [Legacy](../life/legacy.md) |
 | Dwelling on the fear of death | Widen your interests beyond the self | [Growing Old](../life/growing-old.md) |

@@ -2,6 +2,7 @@
 
 - [Growing Old](growing-old.md): Bertrand Russell's answer to the fear of death.
 - [Personal Growth](personal-growth.md): The handful of ideas I run my own life on.
+- [Lucky Than Good](lucky-than-good.md): Ten traits that build luck, and the discernment to know when to pivot.
 - [Flourishing](flourishing.md): Six directions for the seeking drive, and why direction beats arrival.
 - [Legacy](legacy.md): Why wanting to be remembered is ego, and what is worth passing on anyway.
 - [Compatibility](compatibility.md): Fit in the three realms, and the luck that decides whether two people meet.
