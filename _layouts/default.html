@@ -23,7 +23,15 @@
         This site is open source. {% github_edit_link "Improve this page" %}.
       </div>
       {% endif %}
-      <p class="text-small text-center border-top border-gray-light mt-5 pt-3"><a href="{{ "/all.html" | relative_url }}">All entries</a> | <a href="https://que-one.translate.goog{{ page.url }}?_x_tr_sl=en&_x_tr_tl=es">Español</a></p>
+      <p class="text-small text-center border-top border-gray-light mt-5 pt-3"><a href="{{ "/all.html" | relative_url }}">All entries</a> | <a id="lang-link" href="https://que-one.translate.goog{{ page.url }}?_x_tr_sl=en&_x_tr_tl=es">Español</a></p>
+      <script>
+        if (/\.translate\.goog$/.test(location.hostname)) {
+          const lang = document.currentScript.previousElementSibling.querySelector('#lang-link');
+          lang.textContent = 'English';
+          lang.setAttribute('translate', 'no');
+          lang.href = 'https://que.one' + location.pathname;
+        }
+      </script>
     </div>
     <script src="https://cdnjs.cloudflare.com/ajax/libs/anchor-js/4.1.0/anchor.min.js" integrity="sha256-lZaRhKri35AyJSypXXs4o6OPFTbTmUoltBbDCbdzegg=" crossorigin="anonymous"></script>
     <script>anchors.add();</script>

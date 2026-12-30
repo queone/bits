@@ -3,6 +3,7 @@
 | Version | Summary |
 |---------|---------|
 | Unreleased | |
+| 26.12.30d | Show an English link back to the original on translated pages |
 | 26.12.30c | Update gavel to v0.97.0 |
 | 26.12.30b | Update gavel shared files to v0.95.0 |
 | 26.12.30a | Update gavel shared files to v0.93.0 |
