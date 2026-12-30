@@ -3,6 +3,7 @@
 | Version | Summary |
 |---------|---------|
 | Unreleased | |
+| 26.12.30a | Update gavel shared files to v0.93.0 |
 | 26.12.29a | Add a take on traits that build luck, and knowing when to pivot |
 | 26.12.28a | Update gavel to v0.90.0 |
 | 26.12.21a | Add a note on iCloud Contacts sync that fails silently, and the fix |
